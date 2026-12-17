@@ -1,0 +1,17 @@
+# ÇALIŞTIRMADAN ÖNCE OKUYUNUZ
+
+Bu projeyi sorunsuz bir şekilde görüntüleyebilmek için aşağıdaki adımlara dikkat ediniz.
+
+1. Proje dosyalarını bilgisayarınıza indirdikten sonra tüm dosyaların aynı klasör yapısı içerisinde bulunduğundan emin olunuz.
+
+2. HTML dosyasını açarken CSS (style) dosyasının da proje içerisinde bulunması gerekmektedir. HTML ve CSS dosyaları birlikte çalışacak şekilde hazırlanmıştır.
+
+3. Style dosyası; sayfanın tasarımını, görsellerin düzenini, renkleri, yazı fontlarını ve diğer görsel özellikleri kontrol etmektedir. Bu nedenle CSS dosyası olmadan açıldığında tasarım düzgün görüntülenmeyebilir.
+
+4. Görsellerin doğru görüntülenebilmesi için proje içerisindeki görsel dosyalarının silinmemesi, taşınmaması veya isimlerinin değiştirilmemesi gerekmektedir.
+
+5. Projeyi çalıştırmak için HTML dosyasını tarayıcı üzerinden açmanız yeterlidir. Daha iyi bir geliştirme ve görüntüleme deneyimi için Visual Studio Code ve Live Server eklentisi de kullanılabilir.
+
+**Önemli:** HTML, CSS ve görsel dosyalarının birbirleriyle olan bağlantılarını koruyunuz. Projenin tasarımının ve tüm özelliklerinin doğru çalışabilmesi için dosyaları birlikte kullanınız.
+
+İyi incelemeler!
